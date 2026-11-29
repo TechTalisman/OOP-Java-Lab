@@ -26,7 +26,6 @@ public class prog3 {
                 }
             }
         }
-
         System.out.println("Sorted numbers in ascending order:");
         for (int n : num) {
             System.out.print(n + " ");
