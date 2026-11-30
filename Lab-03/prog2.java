@@ -12,7 +12,6 @@ class Rectangle {
         breadth = sc.nextDouble();
         sc.close();
     }
-
    
     public void calculate() {
         area = length * breadth;
