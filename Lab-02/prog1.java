@@ -5,7 +5,6 @@ public class prog1 {
             System.out.println("Please enter exactly three numbers as command-line arguments.");
             return;
         }
-
         try {
             
             int a = Integer.parseInt(args[0]);
