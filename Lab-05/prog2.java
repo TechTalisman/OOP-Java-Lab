@@ -5,6 +5,7 @@ interface Motor {
     void consume();
 }
 
+
 class WashingMachine implements Motor {
     int capacity; 
 
