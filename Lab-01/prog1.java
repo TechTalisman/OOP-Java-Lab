@@ -26,5 +26,6 @@ public class L1_P1 {
         System.out.println("Section: "+sec);
         System.out.println("Branch: "+str);
         in.close();
+            
     }
 }
